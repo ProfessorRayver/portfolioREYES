@@ -864,6 +864,30 @@ h1, h2, h3, h4, h5, h6 {
   transition: all var(--transition-base);
 }
 
+.cert-card.cert-featured {
+  border: 1.5px solid var(--color-lemon);
+  box-shadow: 0 0 0 3px rgba(255, 221, 89, 0.18), 0 16px 40px rgba(12, 27, 72, 0.08);
+  position: relative;
+}
+
+.cert-featured-tag {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: var(--color-lemon);
+  color: #1a1a1a;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
 .cert-card:hover {
   transform: translateY(-6px);
   border-color: var(--color-glacier);
