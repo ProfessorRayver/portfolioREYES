@@ -952,6 +952,22 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 600;
 }
 
+.cert-verify-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-glacier-deep);
+  text-decoration: none;
+  width: fit-content;
+}
+
+.cert-verify-link:hover {
+  text-decoration: underline;
+}
+
 /* ── CERTIFICATE LIGHTBOX (immersive, viewport-locked) ───── */
 
 /* Default = maximized. The dialog is exactly the viewport, never taller,
