@@ -438,13 +438,13 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .hero-glow-1 {
-  background: rgba(110, 167, 234, 0.35);
+  background: rgba(110, 167, 234, 0.22);
   top: -12%;
   right: -8%;
 }
 
 .hero-glow-2 {
-  background: rgba(242, 234, 30, 0.25);
+  background: rgba(242, 234, 30, 0.15);
   bottom: -15%;
   left: -8%;
 }
@@ -1756,11 +1756,6 @@ h1, h2, h3, h4, h5, h6 {
     padding-top: 7.25rem;
     padding-bottom: 3.5rem;
     overflow: hidden;
-  }
-
-  .hero-bg-photo {
-    background-position: 62% center !important;
-    opacity: 0.18 !important;
   }
 
   .hero-badge {
