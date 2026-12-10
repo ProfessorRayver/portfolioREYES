@@ -202,6 +202,10 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-glacier-deep);
 }
 
+.section-header-plain .section-title {
+  color: var(--color-navy);
+}
+
 .section-subtitle {
   font-size: 1.1rem;
   color: var(--text-secondary);
@@ -571,6 +575,39 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* Hero Profile Card */
+.hero-profile-name {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--color-navy);
+  margin-bottom: 0.25rem;
+}
+
+.hero-profile-role {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.88rem;
+  color: var(--color-glacier-deep);
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+
+.hero-profile-tags {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.hero-profile-stats {
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  justify-content: space-around;
+  align-items: stretch;
+}
+
+.hero-profile-stats-divider {
+  border-right: 1px solid var(--border-light);
+}
+
 .hero-profile-card {
   padding: 2.5rem 2rem;
   text-align: center;
@@ -1820,13 +1857,13 @@ h1, h2, h3, h4, h5, h6 {
     border-width: 1px;
   }
 
-  .hero-profile-card .mt-4.pt-3 {
+  .hero-profile-stats {
     display: grid !important;
     grid-template-columns: 1fr;
     gap: 0.85rem;
   }
 
-  .hero-profile-card .mt-4.pt-3 > div[style*="border-right"] {
+  .hero-profile-stats-divider {
     display: none;
   }
 
