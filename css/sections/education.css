@@ -1,0 +1,21 @@
+/* Education & leadership */
+
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2.5rem, 6vw, 5rem);
+}
+.col-title { padding-bottom: .9rem; border-bottom: 1px solid var(--ink); }
+
+.entry { padding-block: 1.4rem; border-bottom: 1px solid var(--line); }
+.entry-meta { font: .78rem/1.5 var(--mono); color: var(--ink-2); }
+.entry h3 { margin-top: .35rem; font: 400 1.5rem/1.2 var(--serif); }
+.entry p { margin-top: .3rem; color: var(--ink-2); font-size: .97rem; }
+.entry .tags { margin-top: .7rem; font: .76rem/1.7 var(--mono); color: var(--ink); }
+.entry--ref { background: var(--paper-2); border-bottom: 0; padding: 1.3rem 1.4rem; margin-top: 1.5rem; border-radius: 6px; }
+.entry--ref h3 { font-size: 1.3rem; }
+
+
+@media (max-width: 900px) {
+  .edu-grid { grid-template-columns: 1fr; }
+}

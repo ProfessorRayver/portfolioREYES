@@ -1,0 +1,27 @@
+<dialog id="certModal" class="lightbox" aria-labelledby="certModalTitle">
+  <div class="lb-top">
+    <div class="lb-heading">
+      <div class="lb-title" id="certModalTitle"></div>
+      <div class="lb-desc" id="certModalDesc"></div>
+    </div>
+    <div class="lb-actions">
+      <span class="lb-count" id="certCounter" aria-live="polite"></span>
+      <button type="button" class="lb-btn" id="certZoomBtn" aria-pressed="false">Zoom in</button>
+      <a class="lb-btn" id="certModalOpenNew" href="#" target="_blank" rel="noopener">Open original</a>
+      <button type="button" class="lb-btn" onclick="this.closest('dialog').close()">Close</button>
+    </div>
+  </div>
+
+  <div class="lb-main">
+    <button type="button" class="lb-nav lb-prev" id="certPrevBtn" aria-label="Previous">&larr;</button>
+    <div class="lb-stage" id="certModalBody">
+      <img id="certModalImg" src="" alt="" />
+    </div>
+    <button type="button" class="lb-nav lb-next" id="certNextBtn" aria-label="Next">&rarr;</button>
+  </div>
+
+  <div class="lb-foot">
+    <span><kbd>&larr;</kbd> <kbd>&rarr;</kbd> browse &middot; <kbd>Z</kbd> zoom &middot; <kbd>Esc</kbd> close</span>
+    <span>Click the image to zoom</span>
+  </div>
+</dialog>

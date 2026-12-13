@@ -1,0 +1,99 @@
+/* Hero */
+
+.hero {
+  padding-block: clamp(2.5rem, 7vw, 5.5rem) clamp(2.5rem, 5vw, 4rem);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, .8fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  font: 500 .8rem/1.4 var(--mono);
+  color: var(--ink-2);
+}
+.status::before {
+  content: '';
+  flex-shrink: 0;
+  width: .5rem;
+  height: .5rem;
+  border-radius: 50%;
+  background: var(--ok);
+  box-shadow: 0 0 0 4px rgba(46, 158, 91, .18);
+}
+
+.hero-name {
+  margin: 1.4rem 0 .9rem;
+  font: 400 clamp(3.3rem, 9.5vw, 6.8rem)/.95 var(--serif);
+  letter-spacing: -.02em;
+}
+
+.hero-role {
+  font: italic 400 clamp(1.45rem, 2.8vw, 2rem)/1.25 var(--serif);
+  color: var(--accent);
+}
+
+.hero-lead {
+  max-width: 36rem;
+  margin-top: 1.5rem;
+  font-size: 1.12rem;
+  color: var(--ink-2);
+}
+
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 2rem;
+}
+
+.portrait img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 6px;
+  background: var(--paper-2);
+}
+.portrait figcaption {
+  margin-top: .75rem;
+  font: .75rem/1.5 var(--mono);
+  color: var(--ink-2);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+  border-top: 1px solid var(--line);
+}
+.fact { padding: 1.5rem 1.5rem 0 0; }
+.fact + .fact { padding-left: 1.5rem; border-left: 1px solid var(--line); }
+.fact b {
+  display: block;
+  font: 400 clamp(2.1rem, 4.6vw, 3.1rem)/1 var(--serif);
+}
+.fact span {
+  display: block;
+  margin-top: .5rem;
+  font: .78rem/1.5 var(--mono);
+  color: var(--ink-2);
+}
+
+
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .portrait { max-width: 21rem; }
+}
+
+@media (max-width: 560px) {
+  .facts { grid-template-columns: 1fr; }
+  .fact, .fact + .fact { padding: 1.2rem 0; border-left: 0; border-bottom: 1px solid var(--line); }
+  .hero-cta .btn { flex: 1 1 100%; justify-content: center; }
+}

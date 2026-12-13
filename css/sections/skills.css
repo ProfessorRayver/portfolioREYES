@@ -1,0 +1,24 @@
+/* Skills */
+
+.skill-row {
+  display: grid;
+  grid-template-columns: minmax(0, 12rem) minmax(0, 1fr);
+  gap: .5rem 2.5rem;
+  padding-block: 1.3rem;
+  border-bottom: 1px solid var(--line);
+}
+.skill-row h3 {
+  padding-top: .25rem;
+  font: 500 .75rem/1.5 var(--mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+.skill-list { display: flex; flex-wrap: wrap; gap: .2rem 1.5rem; }
+.skill-list li { color: var(--ink-2); }
+.skill-list li.focus { color: var(--ink); font-weight: 600; }
+
+
+@media (max-width: 900px) {
+  .skill-row { grid-template-columns: 1fr; }
+}

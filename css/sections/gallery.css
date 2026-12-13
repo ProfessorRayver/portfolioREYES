@@ -1,0 +1,21 @@
+/* Gallery */
+
+.gallery { column-count: 3; column-gap: 1rem; }
+.shot { break-inside: avoid; margin: 0 0 1.25rem; }
+.shot button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--paper-2);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.shot img { width: 100%; height: auto; transition: transform .35s ease; }
+.shot button:hover img { transform: scale(1.025); }
+.shot figcaption { margin-top: .5rem; font: .76rem/1.5 var(--mono); color: var(--ink-2); }
+
+
+@media (max-width: 900px) {
+  .gallery { column-count: 2; }
+}
