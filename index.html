@@ -42,24 +42,23 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/base.css?v=dde168c8" />
-  <link rel="stylesheet" href="css/layout.css?v=dde168c8" />
-  <link rel="stylesheet" href="css/components.css?v=dde168c8" />
-  <link rel="stylesheet" href="css/sections/hero.css?v=dde168c8" />
-  <link rel="stylesheet" href="css/sections/about.css?v=dde168c8" />
-  <link rel="stylesheet" href="css/sections/experience.css?v=dde168c8" />
-  <link rel="stylesheet" href="css/sections/skills.css?v=dde168c8" />
-  <link rel="stylesheet" href="css/sections/certificates.css?v=dde168c8" />
-  <link rel="stylesheet" href="css/sections/achievements.css?v=dde168c8" />
-  <link rel="stylesheet" href="css/sections/education.css?v=dde168c8" />
-  <link rel="stylesheet" href="css/sections/gallery.css?v=dde168c8" />
-  <link rel="stylesheet" href="css/sections/contact.css?v=dde168c8" />
-  <link rel="stylesheet" href="css/lightbox.css?v=dde168c8" />
+  <link rel="stylesheet" href="css/base.css?v=f71e5416" />
+  <link rel="stylesheet" href="css/layout.css?v=f71e5416" />
+  <link rel="stylesheet" href="css/components.css?v=f71e5416" />
+  <link rel="stylesheet" href="css/sections/hero.css?v=f71e5416" />
+  <link rel="stylesheet" href="css/sections/about.css?v=f71e5416" />
+  <link rel="stylesheet" href="css/sections/experience.css?v=f71e5416" />
+  <link rel="stylesheet" href="css/sections/skills.css?v=f71e5416" />
+  <link rel="stylesheet" href="css/sections/certificates.css?v=f71e5416" />
+  <link rel="stylesheet" href="css/sections/achievements.css?v=f71e5416" />
+  <link rel="stylesheet" href="css/sections/education.css?v=f71e5416" />
+  <link rel="stylesheet" href="css/sections/gallery.css?v=f71e5416" />
+  <link rel="stylesheet" href="css/sections/contact.css?v=f71e5416" />
+  <link rel="stylesheet" href="css/lightbox.css?v=f71e5416" />
   <script>
     document.documentElement.classList.add('js');
     try {
-      var t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      document.documentElement.dataset.theme = t;
+      document.documentElement.dataset.theme = localStorage.getItem('theme') === 'dark' ? 'dark' : 'light';
     } catch (e) {}
   </script>
 </head>
@@ -117,6 +116,7 @@
         </div>
 
         <div class="facts reveal" style="--d:.25s">
+          <div class="fact"><b>1.00</b><span>General Weighted Average, the highest possible</span></div>
           <div class="fact"><b>46th</b><span>ASEAN AI International Hackathon 2026</span></div>
           <div class="fact"><b>Top 10</b><span>AWS Innovation Cup 2025, national finalist</span></div>
           <div class="fact"><b>15</b><span>Certificates and recognitions</span></div>
@@ -635,9 +635,10 @@
             <div class="award-year">2023 – Present</div>
             <div>
               <h3>Consistent President's Lister (Academic Honor Roll)</h3>
-              <p>Polytechnic University of the Philippines – Biñan Campus • Maintained highest academic honors.</p>
+              <p>Polytechnic University of the Philippines – Biñan Campus • Maintained highest academic honors with a
+                General Weighted Average of 1.00, the highest possible.</p>
             </div>
-            <div class="award-result">Academic Excellence</div>
+            <div class="award-result top">GWA 1.00</div>
           </div>
 
           <div class="award">
@@ -733,7 +734,7 @@
               <div class="entry-meta">2023 – 2027 (Expected) &middot; 4th Year</div>
               <h3>Bachelor of Science in Information Technology</h3>
               <p>Polytechnic University of the Philippines – Biñan Campus, Biñan, Laguna</p>
-              <p class="tags">President's Lister (2023 – Present) · Full-Stack Capstone Lead</p>
+              <p class="tags">GWA 1.00 · President's Lister (2023 – Present) · Full-Stack Capstone Lead</p>
             </div>
 
             <div class="entry">
@@ -980,7 +981,7 @@
     </div>
   </dialog>
 
-  <script type="module" src="js/main.js?v=dde168c8"></script>
+  <script type="module" src="js/main.js?v=f71e5416"></script>
 </body>
 
 </html>
