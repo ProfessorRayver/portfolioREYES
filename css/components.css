@@ -50,3 +50,18 @@
   .js .reveal { opacity: 1; transform: none; transition: none; }
   * { transition-duration: .01ms !important; }
 }
+
+[data-theme="dark"] .btn-primary:hover { background: var(--accent); border-color: var(--accent); color: #111318; }
+[data-theme="dark"] .award-result.top { background: linear-gradient(transparent 58%, rgba(242, 234, 30, .35) 58%); }
+
+/* Justified body copy on wider screens; hyphenation avoids wide gaps. */
+@media (min-width: 700px) {
+  .hero-lead,
+  .about-text p:not(.lead),
+  .work-list li,
+  .contact-lead,
+  .entry p {
+    text-align: justify;
+    hyphens: auto;
+  }
+}

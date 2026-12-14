@@ -1,6 +1,6 @@
 /* Contact (navy closing section) */
 
-.section--dark { background: var(--navy); color: var(--paper); border-top: 0; }
+.section--dark { background: var(--navy); color: #F6F4EE; border-top: 0; }
 .section--dark .label { color: #AEB9D6; }
 
 .contact-grid {
@@ -33,3 +33,16 @@
 @media (max-width: 900px) {
   .contact-grid { grid-template-columns: 1fr; }
 }
+
+.contact-mail-row { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-top: 2rem; }
+.contact-mail-row .contact-mail { margin-top: 0; }
+.copy-btn {
+  padding: .45rem .95rem;
+  border: 1px solid rgba(246, 244, 238, .35);
+  border-radius: 999px;
+  background: transparent;
+  color: #F6F4EE;
+  font: 500 .82rem/1 var(--sans);
+  transition: background .15s ease, color .15s ease;
+}
+.copy-btn:hover { background: var(--lemon); border-color: var(--lemon); color: var(--navy); }

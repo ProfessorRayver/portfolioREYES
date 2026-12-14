@@ -26,7 +26,7 @@ function highlightActiveSection() {
   if (!('IntersectionObserver' in window)) return;
 
   const links = Array.from(document.querySelectorAll('.nav-links a[data-section]'));
-  const watched = ['hero', ...links.map((a) => a.dataset.section)]
+  const watched = ['hero', ...links.map((a) => a.dataset.section), 'contact']
     .map((id) => document.getElementById(id))
     .filter(Boolean);
 

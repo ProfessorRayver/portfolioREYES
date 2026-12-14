@@ -7,7 +7,7 @@
 
     <div class="cert-group">
       <h3 class="label cert-group-title reveal">Featured</h3>
-      <div class="cert-grid">
+      <div class="cert-grid cert-grid--featured">
 
         <article class="cert cert--lg reveal">
           <button type="button" class="cert-open cert-trigger" data-group="certs"
@@ -81,9 +81,15 @@
 
     <div class="cert-group">
       <h3 class="label cert-group-title reveal">More credentials</h3>
+      <div class="cert-filters" role="group" aria-label="Filter credentials">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">All <span>11</span></button>
+        <button type="button" class="chip" data-filter="competition" aria-pressed="false">Competitions <span>8</span></button>
+        <button type="button" class="chip" data-filter="certification" aria-pressed="false">Certifications <span>2</span></button>
+        <button type="button" class="chip" data-filter="workshop" aria-pressed="false">Workshops <span>1</span></button>
+      </div>
       <div class="cert-grid cert-grid--sm">
 
-        <article class="cert reveal">
+        <article class="cert reveal" data-cat="competition">
           <button type="button" class="cert-open cert-trigger" data-group="certs"
             data-cert-src="assets/certificates/image1.png"
             data-cert-title="ASEAN AI Hackathon 2026 — Certificate of Participation"
@@ -99,7 +105,7 @@
           </button>
         </article>
 
-        <article class="cert reveal" style="--d:.05s">
+        <article class="cert reveal" data-cat="workshop" style="--d:.05s">
           <button type="button" class="cert-open cert-trigger" data-group="certs"
             data-cert-src="assets/certificates/image2.jpeg"
             data-cert-title="Human-Centric AI and Regional Problem Solving"
@@ -115,7 +121,7 @@
           </button>
         </article>
 
-        <article class="cert reveal" style="--d:.1s">
+        <article class="cert reveal" data-cat="competition" style="--d:.1s">
           <button type="button" class="cert-open cert-trigger" data-group="certs"
             data-cert-src="assets/certificates/image4.png"
             data-cert-title="AWS Innovation Cup 2025 — National Finalist"
@@ -131,7 +137,7 @@
           </button>
         </article>
 
-        <article class="cert reveal">
+        <article class="cert reveal" data-cat="competition">
           <button type="button" class="cert-open cert-trigger" data-group="certs"
             data-cert-src="assets/certificates/image6.jpeg"
             data-cert-title="SiKAPTala 2026 National Leaderboard — Rank #7"
@@ -147,7 +153,7 @@
           </button>
         </article>
 
-        <article class="cert reveal" style="--d:.05s">
+        <article class="cert reveal" data-cat="competition" style="--d:.05s">
           <button type="button" class="cert-open cert-trigger" data-group="certs"
             data-cert-src="assets/certificates/image5.png"
             data-cert-title="SiKAPTala 2026: National CS &amp; IT Competition"
@@ -163,7 +169,7 @@
           </button>
         </article>
 
-        <article class="cert reveal" style="--d:.1s">
+        <article class="cert reveal" data-cat="certification" style="--d:.1s">
           <button type="button" class="cert-open cert-trigger" data-group="certs"
             data-cert-src="assets/certificates/image9.png"
             data-cert-title="Postman API Fundamentals Student Expert"
@@ -179,7 +185,7 @@
           </button>
         </article>
 
-        <article class="cert reveal">
+        <article class="cert reveal" data-cat="competition">
           <button type="button" class="cert-open cert-trigger" data-group="certs"
             data-cert-src="assets/certificates/image10.png"
             data-cert-title="Techno Trivia: An ICT Quiz Bee — CHAMPION"
@@ -195,7 +201,7 @@
           </button>
         </article>
 
-        <article class="cert reveal" style="--d:.05s">
+        <article class="cert reveal" data-cat="competition" style="--d:.05s">
           <button type="button" class="cert-open cert-trigger" data-group="certs"
             data-cert-src="assets/certificates/image11.png"
             data-cert-title="TUMPAK: PUP Biñan Ultimate Quiz Showdown — CHAMPION"
@@ -211,7 +217,7 @@
           </button>
         </article>
 
-        <article class="cert reveal" style="--d:.1s">
+        <article class="cert reveal" data-cat="competition" style="--d:.1s">
           <button type="button" class="cert-open cert-trigger" data-group="certs"
             data-cert-src="assets/certificates/image7.png"
             data-cert-title="SiKAPTala 2025: Collegiate Quiz Bee Finalist"
@@ -227,7 +233,7 @@
           </button>
         </article>
 
-        <article class="cert reveal">
+        <article class="cert reveal" data-cat="certification">
           <button type="button" class="cert-open cert-trigger" data-group="certs"
             data-cert-src="assets/certificates/scrum-devops.png"
             data-cert-title="Scrum for Operations &amp; DevOps Fundamentals Certified"
@@ -243,7 +249,7 @@
           </button>
         </article>
 
-        <article class="cert reveal" style="--d:.05s">
+        <article class="cert reveal" data-cat="competition" style="--d:.05s">
           <button type="button" class="cert-open cert-trigger" data-group="certs"
             data-cert-src="assets/certificates/image3.png"
             data-cert-title="AWS Innovation Cup 2025 — Team FRIZZ Official Poster"

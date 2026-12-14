@@ -11,6 +11,7 @@
 .site-header.scrolled { border-color: var(--line); }
 
 .nav {
+  gap: 1rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -18,6 +19,7 @@
 }
 
 .brand {
+  margin-right: auto;
   font: 400 1.5rem/1 var(--serif);
   letter-spacing: .01em;
   text-decoration: none;
@@ -106,3 +108,18 @@
   .nav-links a { padding: .85rem 0; border-bottom: 1px solid var(--line); }
   .nav-links a.nav-cta { margin-top: .9rem; text-align: center; border-color: var(--ink); }
 }
+
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  transition: border-color .15s ease, transform .3s ease;
+}
+.theme-toggle:hover { border-color: var(--ink); }
+[data-theme="dark"] .theme-toggle { transform: rotate(180deg); }

@@ -20,6 +20,16 @@
   --nav-h: 64px;
 }
 
+:root[data-theme="dark"] {
+  --paper: #111318;
+  --paper-2: #1B1E25;
+  --ink: #ECEAE3;
+  --ink-2: #A3A9B6;
+  --line: #2C3039;
+  --accent: #8AB4F8;
+  color-scheme: dark;
+}
+
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -32,6 +42,7 @@ html {
 html.lb-open { overflow: hidden; }
 
 body {
+  transition: background-color .25s ease, color .25s ease;
   margin: 0;
   background: var(--paper);
   color: var(--ink);

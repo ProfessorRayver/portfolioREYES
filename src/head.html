@@ -31,7 +31,7 @@
   <meta name="twitter:image:alt" content="RSR — Rayver S. Reyes developer portfolio" />
 
   <link rel="image_src" href="/assets/social-preview.png" />
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -40,5 +40,11 @@
     rel="stylesheet" />
 
   <link rel="stylesheet" href="__CSS__" />
-  <script>document.documentElement.classList.add('js');</script>
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
 </head>

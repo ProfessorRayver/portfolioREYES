@@ -38,7 +38,8 @@ export function initLightbox() {
   document.addEventListener('click', (e) => {
     const trigger = e.target.closest('[data-cert-src]');
     if (!trigger) return;
-    items = Array.from(document.querySelectorAll(`[data-cert-src][data-group="${trigger.dataset.group}"]`));
+    items = Array.from(document.querySelectorAll(`[data-cert-src][data-group="${trigger.dataset.group}"]`))
+      .filter((el) => !el.closest('[hidden]'));
     show(items.indexOf(trigger));
     document.documentElement.classList.add('lb-open');
     dlg.showModal();
